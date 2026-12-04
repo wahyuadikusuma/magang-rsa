@@ -16,6 +16,13 @@ function farewell($name) {
 
 function welcome($name) {
     return "Welcome, " . $name . "!";
+function add($a, $b) {
+    return $a + $b;
+}   
+
+function multiply($a, $b) {
+    return $a * $b;
+}     
 function simmyGreet($buah) {
     return "Kabar gembira untuk kita semua. Kulit " . $buah . " kini ada ekstraknya.";
 }
