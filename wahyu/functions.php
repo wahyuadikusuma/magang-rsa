@@ -6,6 +6,8 @@ function helloWorld() {
 
 function helloNopall() {
     echo "Hello, I'm `Nopall`";
+}
+
 function greet($name) {
     return "Hello, " . $name . "!";
 }
@@ -16,6 +18,9 @@ function farewell($name) {
 
 function welcome($name) {
     return "Welcome, " . $name . "!";
+
+}
+
 function add($a, $b) {
     return $a + $b;
 }   
@@ -29,7 +34,7 @@ function simmyGreet($buah) {
 
 function countAge($birthYear) {
     $currentYear = date("Y");
-    return "Umur saya " $currentYear - $birthYear;
+    return "Umur saya " . ($currentYear - $birthYear);
 }
 
 function fibbonaci($n) {
