@@ -7,3 +7,13 @@ function greet($name) {
 function simmyGreet($buah) {
     return "Kabar gembira untuk kita semua. Kulit " . $buah . " kini ada ekstraknya.";
 }
+
+function fibbonaci($n) {
+    if ($n <= 0) {
+        return 0;
+    } elseif ($n == 1) {
+        return 1;
+    } else {
+        return fibbonaci($n - 1) + fibbonaci($n - 2);
+    }
+}
