@@ -4,6 +4,10 @@ function greet($name) {
     return "Hello, " . $name . "!";
 }
 
+function countAge($birthYear) {
+    $currentYear = date("Y");
+    return "Umur saya " $currentYear - $birthYear;
+
 function fibbonaci($n) {
     if ($n <= 0) {
         return 0;
