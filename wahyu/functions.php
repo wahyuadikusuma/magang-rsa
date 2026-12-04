@@ -1,5 +1,9 @@
 <?php
 
-function greet($name) {
-    return "Hello, " . $name . "!";
+function helloWorld() {
+    echo "Hello, World!";
+}
+
+function helloNopall() {
+    echo "Hello, I'm `Nopall`";
 }
