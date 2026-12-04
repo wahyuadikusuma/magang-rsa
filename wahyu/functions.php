@@ -1,5 +1,11 @@
 <?php
 
+function helloWorld() {
+    echo "Hello, World!";
+}
+
+function helloNopall() {
+    echo "Hello, I'm `Nopall`";
 function greet($name) {
     return "Hello, " . $name . "!";
 }
@@ -10,9 +16,14 @@ function farewell($name) {
 
 function welcome($name) {
     return "Welcome, " . $name . "!";
+function simmyGreet($buah) {
+    return "Kabar gembira untuk kita semua. Kulit " . $buah . " kini ada ekstraknya.";
+}
+
 function countAge($birthYear) {
     $currentYear = date("Y");
     return "Umur saya " $currentYear - $birthYear;
+}
 
 function fibbonaci($n) {
     if ($n <= 0) {
