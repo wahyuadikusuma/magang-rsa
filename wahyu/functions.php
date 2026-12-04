@@ -10,6 +10,13 @@ function greet($name) {
     return "Hello, " . $name . "!";
 }
 
+function add($a, $b) {
+    return $a + $b;
+}   
+
+function multiply($a, $b) {
+    return $a * $b;
+}     
 function simmyGreet($buah) {
     return "Kabar gembira untuk kita semua. Kulit " . $buah . " kini ada ekstraknya.";
 }
